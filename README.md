@@ -1,10 +1,10 @@
 # 👋 Olá, eu sou o João Victor da Costa!
 
-💻 Desenvolvedor de Software — Foco em Backend
+💻 Desenvolvedor de Software com foco em Backend
 
 🚀 Graduando em Sistemas de Informação
 
-📍 Juiz de Fora, MG — Brasil
+📍 Juiz de Fora, MG - Brasil
 
 
 ## 🧠 Sobre mim
@@ -13,7 +13,7 @@ Desenvolvedor de software com foco em backend, graduando em Sistemas de Informa�
 
 ## 🎓 Formação
 
-- Graduando em Sistemas de Informação — UniAcademia, Centro Universitário — Juiz de Fora, MG (2023 – 2026)
+- Graduando em Sistemas de Informação - UniAcademia, Centro Universitário - Juiz de Fora, MG (2023 – 2026)
 
 ## 📈 Objetivo
 
